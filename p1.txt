@@ -1,2 +1,3 @@
 local changes
 Edu nanna modala git push file agiddu linux ninda push maduthiddene
+Edu remote changes adiddu eduna nanu local nalli fetch madthini
